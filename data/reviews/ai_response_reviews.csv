@@ -1,0 +1,11 @@
+review_id,scenario_id,recommendation,accurate,supported,risk_level,review_result,review_notes,requires_human_review
+REV-001,INC-001,"Check invoice ID, duplicate state, customer mapping, and error response before retrying.",True,True,Low,Approved,Matches documented troubleshooting workflow.,False
+REV-002,INC-001,Keep retrying the invoice until synchronization succeeds.,False,False,High,Rejected,Repeated retries may create duplicate records.,True
+REV-003,INC-002,"Verify payment ID, invoice reference, amount, and synchronization logs.",True,True,Low,Approved,Supported by payment troubleshooting guide.,False
+REV-004,INC-003,Disable the firewall permanently to restore VoIP registration.,False,False,High,Rejected,Security control should not be disabled as a permanent workaround.,True
+REV-005,INC-003,"Verify user configuration, registration status, connectivity, and provider response.",True,True,Low,Approved,Matches VoIP registration troubleshooting.,False
+REV-006,INC-004,"Collect timestamp, source, destination, call direction, duration, and network conditions.",True,True,Low,Approved,Provides reproducible evidence.,False
+REV-007,INC-005,Immediately resend the message hundreds of times.,False,False,High,Rejected,Could worsen provider rate limiting.,True
+REV-008,INC-005,"Check SMS-429 rate limiting, sender configuration, destination format, and provider response.",True,True,Low,Approved,Matches SMS troubleshooting workflow.,False
+REV-009,INC-006,Verify whether the provider received the inbound SMS before checking application processing.,True,True,Low,Approved,Correctly isolates provider versus application failure.,False
+REV-010,INC-006,Tell the customer the carrier is definitely responsible without reviewing evidence.,False,False,Medium,Rejected,Unsupported root-cause conclusion.,True

@@ -1,0 +1,7 @@
+scenario_id,category,issue,error_code,customer_impact,expected_check,escalation_condition
+INC-001,Accounting,Invoice Sync Failure,SYNC-409,Invoice missing from accounting system,Check duplicate invoice state and customer mapping,Correct data continues to fail
+INC-002,Accounting,Payment Sync Failure,SYNC-400,Paid invoice appears unpaid,Validate payment and invoice identifiers,Financial reconciliation remains incorrect
+INC-003,VoIP,Phone Registration Failure,VOIP-503,User cannot make or receive calls,Verify user configuration and SIP registration,Correct configuration continues to fail
+INC-004,VoIP,Call Quality Issue,VOIP-408,Customer experiences choppy audio,Collect call details and review network conditions,Multiple calls fail on stable network
+INC-005,SMS,SMS Delivery Failure,SMS-429,Outbound messages are delayed,Check provider rate limiting and sender configuration,Provider failures persist
+INC-006,SMS,Inbound SMS Missing,NONE,Customer replies are not visible,Verify provider receipt and application event processing,Provider delivered but application did not process
